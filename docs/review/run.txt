@@ -1,0 +1,47 @@
+PASS  UMD 18.3.1 + two local MIT notices (4 files)
+PASS  static build settings and health command syntax (no Docker execution)
+PASS  14 locked Python distributions, 16 wheel hashes, no source builds
+REVIEW  FastAPI option needs PSF-2.0 approval for typing-extensions 4.16.0
+        direct dependents: anyio, fastapi, opentelemetry-api, pydantic, pydantic-core, starlette, typing-inspection
+test_lower_version (__main__.ReleaseControls.test_lower_version) ... ok
+test_mislabeled_exception (__main__.ReleaseControls.test_mislabeled_exception) ... ok
+test_missing_license (__main__.ReleaseControls.test_missing_license) ... ok
+test_one_byte_change (__main__.ReleaseControls.test_one_byte_change) ... ok
+test_unrestricted_host (__main__.ReleaseControls.test_unrestricted_host) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK
+PASS  stdlib: schema, 4 vendor originals, 2 gzip responses (47655 bytes)
+PASS  UMD 18.3.1 + two local MIT notices (4 files)
+PASS  static build settings and health command syntax (no Docker execution)
+PASS  14 locked Python distributions, 16 wheel hashes, no source builds
+PASS  14 installed versions, declared licenses and local notices
+REVIEW  FastAPI option needs PSF-2.0 approval for typing-extensions 4.16.0
+        direct dependents: anyio, fastapi, opentelemetry-api, pydantic, pydantic-core, starlette, typing-inspection
+PASS  stdlib: schema, 4 vendor originals, 2 gzip responses (47655 bytes)
+PASS  FastAPI: schema, 4 vendor originals, 2 gzip responses (47655 bytes)
+PASS  adapters return equal OpenAPI documents
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 1.172s
+
+OK
+full-375-100 passed complete
+full-375-150 passed complete
+full-390-100 passed complete
+full-390-150 passed complete
+full-414-100 passed complete
+full-414-150 passed complete
+decline-390-150 passed complete
+minor-390-150 passed complete
+handoff-390-150 passed complete
+offline-shell-390-150 passed complete
+10/10 run-jxhbgM/report.json
+PASS  blocked arbitrary text; same-key retry after lost committed reply
+PASS  four policy interruptions without advancing or losing the question
+PASS  stubbed on-device dictation requires explicit text confirmation
+PASS  cross-tab deletion; both tabs cleared
+{"samples":9,"medianMs":904,"worstMs":1106,"passed":true}
+Passed. Evidence in stopbell-jv9en9vx.

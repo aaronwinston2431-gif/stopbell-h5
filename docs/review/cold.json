@@ -1,0 +1,127 @@
+{
+  "method": "Local Chromium CDP simulation only. Navigation to consent rendered, hero decoded and two animation frames.",
+  "browser": "159.0.4402.78",
+  "conditions": {
+    "offline": false,
+    "latency": 125,
+    "downloadThroughput": 500000,
+    "uploadThroughput": 125000,
+    "connectionType": "cellular4g"
+  },
+  "cpuThrottle": 4,
+  "cold": true,
+  "budgetMs": 2000,
+  "worstMs": 1106,
+  "medianMs": 904,
+  "passed": true,
+  "rows": [
+    {
+      "width": 375,
+      "height": 812,
+      "run": 1,
+      "readyMs": 1106,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 660,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "run": 2,
+      "readyMs": 930,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 548,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "run": 3,
+      "readyMs": 896,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 536,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 1,
+      "readyMs": 875,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 532,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 2,
+      "readyMs": 870,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 532,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "run": 3,
+      "readyMs": 904,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 552,
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "run": 1,
+      "readyMs": 884,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 536,
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "run": 2,
+      "readyMs": 921,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 552,
+      "errors": []
+    },
+    {
+      "width": 414,
+      "height": 896,
+      "run": 3,
+      "readyMs": 930,
+      "gated": true,
+      "inView": true,
+      "art": true,
+      "noOverflow": true,
+      "fcpMs": 520,
+      "errors": []
+    }
+  ]
+}

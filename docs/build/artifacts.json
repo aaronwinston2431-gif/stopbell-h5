@@ -1,0 +1,326 @@
+{
+  "python": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/annotated-doc/0.0.7/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "annotated_doc-0.0.7-py3-none-any.whl",
+          "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+          "bytes": 5286,
+          "notices": [
+            "annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.9.0",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/annotated-types/0.9.0/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "annotated_types-0.9.0-py3-none-any.whl",
+          "sha256": "aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0",
+          "bytes": 13501,
+          "notices": [
+            "annotated_types-0.9.0.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.17.0",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/anyio/4.17.0/json",
+      "declared_dependencies": [
+        "idna>=2.8",
+        "typing_extensions>=4.16.0; python_version < \"3.15\""
+      ],
+      "wheels": [
+        {
+          "filename": "anyio-4.17.0-py3-none-any.whl",
+          "sha256": "211f4001d0faeb9c51acbb0555f063aa074a1b19f93ae577af258c1a4b6db765",
+          "bytes": 134670,
+          "notices": [
+            "anyio-4.17.0.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license": "BSD-3-Clause",
+      "registry": "https://pypi.org/pypi/click/8.5.1/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "click-8.5.1-py3-none-any.whl",
+          "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+          "bytes": 126163,
+          "notices": [
+            "click-8.5.1.dist-info/licenses/LICENSE.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.170.4",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/fastapi/0.170.4/json",
+      "declared_dependencies": [
+        "starlette>=1.6.0",
+        "anyio>=4.1.0",
+        "pydantic>=2.9.0",
+        "typing-extensions>=4.13.0",
+        "typing-inspection>=0.4.2",
+        "annotated-doc>=0.0.2",
+        "opentelemetry-api>=1.44.0"
+      ],
+      "wheels": [
+        {
+          "filename": "fastapi-0.170.4-py3-none-any.whl",
+          "sha256": "6d5cb79937df7b60aebc79b1907a8f17e7785dbd1f54e5607db0ba10238b6a9f",
+          "bytes": 170749,
+          "notices": [
+            "fastapi-0.170.4.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/h11/0.16.0/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "h11-0.16.0-py3-none-any.whl",
+          "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+          "bytes": 37515,
+          "notices": [
+            "h11-0.16.0.dist-info/licenses/LICENSE.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.22",
+      "license": "BSD-3-Clause",
+      "registry": "https://pypi.org/pypi/idna/3.22/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "idna-3.22-py3-none-any.whl",
+          "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+          "bytes": 70668,
+          "notices": [
+            "idna-3.22.dist-info/licenses/LICENSE.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.2",
+      "license": "Apache-2.0",
+      "registry": "https://pypi.org/pypi/opentelemetry-api/1.46.2/json",
+      "declared_dependencies": [
+        "typing-extensions>=4.5.0"
+      ],
+      "wheels": [
+        {
+          "filename": "opentelemetry_api-1.46.2-py3-none-any.whl",
+          "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+          "bytes": 66146,
+          "notices": [
+            "opentelemetry_api-1.46.2.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/pydantic-core/2.50.5/json",
+      "declared_dependencies": [
+        "typing-extensions>=4.16.0"
+      ],
+      "wheels": [
+        {
+          "filename": "pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+          "sha256": "07a62d44515d674d750cfd86b7ce1dd93111be870f378d7c27b37aeb78d0cb4a",
+          "bytes": 2131910,
+          "notices": [
+            "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+          ]
+        },
+        {
+          "filename": "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+          "sha256": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+          "bytes": 2264846,
+          "notices": [
+            "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+          ]
+        },
+        {
+          "filename": "pydantic_core-2.50.5-cp312-cp312-win_amd64.whl",
+          "sha256": "baa107902f8e38011a5f79836d905eb6bfaac1d4b0bd09fc86509b711d0b09c8",
+          "bytes": 2269672,
+          "notices": [
+            "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/pydantic/2.14.4/json",
+      "declared_dependencies": [
+        "annotated-types>=0.6.0",
+        "pydantic-core==2.50.5",
+        "typing-extensions>=4.16.0",
+        "typing-inspection>=0.4.4"
+      ],
+      "wheels": [
+        {
+          "filename": "pydantic-2.14.4-py3-none-any.whl",
+          "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+          "bytes": 494865,
+          "notices": [
+            "pydantic-2.14.4.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "1.11.2",
+      "license": "BSD-3-Clause",
+      "registry": "https://pypi.org/pypi/starlette/1.11.2/json",
+      "declared_dependencies": [
+        "anyio<5,>=4.0.0",
+        "typing-extensions>=4.10.0; python_version < \"3.13\""
+      ],
+      "wheels": [
+        {
+          "filename": "starlette-1.11.2-py3-none-any.whl",
+          "sha256": "90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1",
+          "bytes": 81601,
+          "notices": [
+            "starlette-1.11.2.dist-info/licenses/LICENSE.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "registry": "https://pypi.org/pypi/typing-extensions/4.16.0/json",
+      "declared_dependencies": [],
+      "wheels": [
+        {
+          "filename": "typing_extensions-4.16.0-py3-none-any.whl",
+          "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+          "bytes": 45571,
+          "notices": [
+            "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "registry": "https://pypi.org/pypi/typing-inspection/0.4.5/json",
+      "declared_dependencies": [
+        "typing-extensions>=4.15.0"
+      ],
+      "wheels": [
+        {
+          "filename": "typing_inspection-0.4.5-py3-none-any.whl",
+          "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+          "bytes": 14874,
+          "notices": [
+            "typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.58.0",
+      "license": "BSD-3-Clause",
+      "registry": "https://pypi.org/pypi/uvicorn/0.58.0/json",
+      "declared_dependencies": [
+        "click>=7.0",
+        "h11>=0.8"
+      ],
+      "wheels": [
+        {
+          "filename": "uvicorn-0.58.0-py3-none-any.whl",
+          "sha256": "438461e63406d4d7688c70cfe5b83ac9bbb3dae0554e653fe4d154c64665603e",
+          "bytes": 89603,
+          "notices": [
+            "uvicorn-0.58.0.dist-info/licenses/LICENSE.md"
+          ]
+        }
+      ]
+    }
+  ],
+  "umd": [
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license": "MIT",
+      "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
+      "url": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+      "members": {
+        "web/vendor/react.production.min.js": {
+          "member": "package/umd/react.production.min.js",
+          "bytes": 10751,
+          "sha256": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd"
+        },
+        "web/vendor/react.LICENSE.txt": {
+          "member": "package/LICENSE",
+          "bytes": 1086,
+          "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+        }
+      }
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "license": "MIT",
+      "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==",
+      "url": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+      "members": {
+        "web/vendor/react-dom.production.min.js": {
+          "member": "package/umd/react-dom.production.min.js",
+          "bytes": 131835,
+          "sha256": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d"
+        },
+        "web/vendor/react-dom.LICENSE.txt": {
+          "member": "package/LICENSE",
+          "bytes": 1086,
+          "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+Verification recorded 2026-12-30 02:36:20 UTC
+CPython 3.12.10
+python -B -S -m unittest discover -s tests/server -p "test_*.py" -v
+
+test_birth_correction_to_terminal_case_releases_slot_and_old_receipts (test_domain.DomainTests.test_birth_correction_to_terminal_case_releases_slot_and_old_receipts) ... ok
+test_booking_reschedule_cancel_and_retry_after_response_loss (test_domain.DomainTests.test_booking_reschedule_cancel_and_retry_after_response_loss) ... ok
+test_cache_is_bounded_and_recent_receipts_survive (test_domain.DomainTests.test_cache_is_bounded_and_recent_receipts_survive) ... ok
+test_concurrent_delivery_uses_one_logical_answer (test_domain.DomainTests.test_concurrent_delivery_uses_one_logical_answer) ... ok
+test_conflict_preserves_existing_slot_and_delete_releases_it (test_domain.DomainTests.test_conflict_preserves_existing_slot_and_delete_releases_it) ... ok
+test_consent_must_be_explicit_current_and_well_formed (test_domain.DomainTests.test_consent_must_be_explicit_current_and_well_formed) ... ok
+test_creation_retries_are_stable_and_removal_prevents_replay (test_domain.DomainTests.test_creation_retries_are_stable_and_removal_prevents_replay) ... ok
+test_handoff_can_resume_before_and_after_booking (test_domain.DomainTests.test_handoff_can_resume_before_and_after_booking) ... ok
+test_id_without_its_own_token_grants_nothing (test_domain.DomainTests.test_id_without_its_own_token_grants_nothing) ... ok
+test_minor_stop_only_preserves_birth_example_and_rights (test_domain.DomainTests.test_minor_stop_only_preserves_birth_example_and_rights) ... ok
+test_only_synthetic_inputs_and_existing_fields_can_change (test_domain.DomainTests.test_only_synthetic_inputs_and_existing_fields_can_change) ... ok
+test_policy_is_a_transient_card_and_never_an_answer (test_domain.DomainTests.test_policy_is_a_transient_card_and_never_an_answer) ... ok
+test_retry_collision_does_not_advance_or_change_other_sessions (test_domain.DomainTests.test_retry_collision_does_not_advance_or_change_other_sessions) ... ok
+test_seven_steps_restore_canonical_values_and_export (test_domain.DomainTests.test_seven_steps_restore_canonical_values_and_export) ... ok
+test_snapshots_are_independent_of_receipts_and_live_state (test_domain.DomainTests.test_snapshots_are_independent_of_receipts_and_live_state) ... ok
+test_two_competing_requests_never_receive_the_same_slot (test_domain.DomainTests.test_two_competing_requests_never_receive_the_same_slot) ... ok
+test_binding_is_explicit (test_http.LoopbackTests.test_binding_is_explicit) ... ok
+test_body_auth_and_method_errors_share_one_shape (test_http.LoopbackTests.test_body_auth_and_method_errors_share_one_shape) ... ok
+test_full_session_with_retry_correction_reservation_and_withdrawal (test_http.LoopbackTests.test_full_session_with_retry_correction_reservation_and_withdrawal) ... ok
+test_offline_assets_have_expected_mime_and_no_directory_listing (test_http.LoopbackTests.test_offline_assets_have_expected_mime_and_no_directory_listing) ... ok
+test_only_local_socket_use_and_no_auth_output (test_http.LoopbackTests.test_only_local_socket_use_and_no_auth_output) ... ok
+test_published_openapi_covers_actual_operations (test_http.LoopbackTests.test_published_openapi_covers_actual_operations) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.447s
+
+OK

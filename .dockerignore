@@ -1,0 +1,26 @@
+# Only runtime code, vendored frontend and the optional Python lock enter the build.
+**
+!Dockerfile
+!requirements.txt
+!server/
+!server/**
+!web/
+!web/**
+
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+**/.venv/
+**/.git/
+**/.env
+**/.env.*
+**/*.log
+**/*.db
+**/*.sqlite*
+**/*.har
+**/*.pem
+**/*.key
+**/*.pfx
+**/Thumbs.db
+**/.DS_Store
+

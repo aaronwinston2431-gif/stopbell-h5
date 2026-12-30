@@ -1,0 +1,6 @@
+# Apply alongside the root compose.yaml, under a separate project name.
+services:
+  stopbell:
+    build:
+      target: fastapi
+

@@ -1,0 +1,27 @@
+services:
+  stopbell:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: demo
+    ports:
+      - "127.0.0.1:8765:8765"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -I
+        - -B
+        - -S
+        - -c
+        - "import http.client as h, json; c=h.HTTPConnection('127.0.0.1',8765,timeout=2); c.request('GET','/openapi.json'); r=c.getresponse(); d=json.load(r); c.close(); raise SystemExit(0 if r.status == 200 and d.get('paths') else 1)"
+      interval: 15s
+      timeout: 4s
+      retries: 5
+      start_period: 8s
+

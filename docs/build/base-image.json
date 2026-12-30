@@ -1,0 +1,12 @@
+{
+  "reference": "docker.io/library/python:3.12.16-slim-bookworm",
+  "metadata": "https://hub.docker.com/v2/repositories/library/python/tags/3.12.16-slim-bookworm",
+  "checked_utc": "2026-12-30",
+  "index": "sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2",
+  "manifests": {
+    "linux/amd64": "sha256:139b4d7d7a59d354cc889099e972f4b3e1652b71ee03209024e74c76660d8ac7",
+    "linux/arm64": "sha256:413bab3bc2e1bc14f71d29c71d145ea22d68feec25963f766508908417faec71"
+  },
+  "scope": "Public tag metadata only. No image pull, layer inspection or container execution."
+}
+
